@@ -1,0 +1,60 @@
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: grid;
+  place-items: center;
+  z-index: 1000;
+}
+
+.dialog {
+  width: min(420px, 92vw);
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid var(--border, #e5e7eb);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.title { margin: 0 0 8px; }
+.message { margin: 0 0 16px; color: #444; }
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.btn {
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border, #e5e7eb);
+  background: #fff;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 120ms, border-color 120ms, box-shadow 120ms, filter 120ms;
+}
+
+.btn:focus {
+  outline: none;
+  border-color: var(--accent, #6d28d9);
+  box-shadow: 0 0 0 3px var(--accent-50, #ede9fe);
+}
+
+.secondary:hover {
+  background: var(--accent-50, #ede9fe);
+  border-color: var(--accent, #6d28d9);
+}
+
+.danger {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+.danger:hover {
+  background: #fee2e2;
+  border-color: #dc2626;
+}
+.danger:active {
+  transform: translateY(1px);
+}

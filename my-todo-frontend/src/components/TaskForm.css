@@ -1,0 +1,47 @@
+.form {
+  display: grid;
+  gap: 12px;
+  max-width: 560px;
+}
+
+.form input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 12px;
+  background: #fff;
+  outline: none;
+  transition: border-color 120ms, box-shadow 120ms;
+}
+
+.form input:focus {
+  border-color: var(--accent, #6d28d9);
+  box-shadow: 0 0 0 3px var(--accent-50, #ede9fe);
+}
+
+.TaskForm-div {
+  display: flex;
+  gap: 8px;
+}
+
+.primary-button {
+  background: var(--accent, #6d28d9);
+  color: #fff;
+  border: 1px solid var(--accent, #6d28d9);
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+.primary-button:hover { filter: brightness(.95); }
+.primary-button:active { transform: translateY(1px); }
+
+.secondry-button {
+  background: #fff;
+  color: inherit;
+  border: 1px solid var(--border, #e5e7eb);
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+.secondry-button:hover {
+  background: var(--accent-50, #ede9fe);
+  border-color: var(--accent, #6d28d9);
+}

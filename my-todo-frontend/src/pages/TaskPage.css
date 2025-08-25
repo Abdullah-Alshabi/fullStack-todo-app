@@ -1,0 +1,45 @@
+.tasks-container{
+    width: 860px;
+    margin: 0 auto;
+}
+.taskPage-first-div {
+    max-width: 860px;
+    margin: 40px auto;
+    padding: 0 16px;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+.taskPage-h1 {
+    margin-bottom: 16px;
+}
+.taskPage-second-div {
+    display: grid;
+    gap: 12px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.search {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: #6d28d9;
+  box-shadow: 0 0 0 3px #ede9fe;
+}
+
+.sort {
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+}
